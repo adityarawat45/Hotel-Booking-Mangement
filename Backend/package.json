@@ -1,0 +1,22 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Backend for hotel-booking-management app",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adityarawat45/Hotel-Booking-Mangement.git"
+  },
+  "keywords": [
+    "na"
+  ],
+  "author": "Aditya",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/adityarawat45/Hotel-Booking-Mangement/issues"
+  },
+  "homepage": "https://github.com/adityarawat45/Hotel-Booking-Mangement#readme"
+}
